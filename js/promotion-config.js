@@ -47,7 +47,7 @@ const PROMOTION_CONFIG = {
   //   "hero-after"   directly below the hero section
   //   "floating"     a small card in the bottom-left corner
   //   "bottom-bar"   a slim bar fixed to the bottom of the screen
-  placement: "hero-after",
+  placement: "floating",
 
   // Optional schedule. Leave "" for no limit.
   // Format:  "YYYY-MM-DDTHH:MM:SS+05:30"   (date, time and UTC offset)
@@ -57,7 +57,7 @@ const PROMOTION_CONFIG = {
   // A date that cannot be understood HIDES the banner (and logs a warning in
   // the browser console) rather than risk showing it at the wrong time.
   // Dates are compared with the visitor's device clock.
-  startDate: "2027-01-01",
+  startDate: "2026-12-01",
   endDate: "2027-01-31",
 
   // Offset used for any date above that does not spell out its own offset.
