@@ -100,16 +100,16 @@ const IMAGE_CONFIG = {
      (If only one of a pair is filled in, the pair is ignored.)                 */
   beforeAfter: [
     {   // 1  Cosmetic dentistry
-      before: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&h=675&q=75&sat=-55&blur=1",
-      after:  "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&h=675&q=75&sat=-25"
+      before: "assets/beforeafter/before1.png",
+      after:  "assets/beforeafter/after1.png"
     },
     {   // 2  Root canal & crown
-      before: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&h=675&q=75&sat=-45&blur=1",
-      after:  "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&h=675&q=75&sat=-20"
+      before: "assets/beforeafter/before2.png",
+      after:  "assets/beforeafter/after2.png"
     },
     {   // 3  Dental implants
-      before: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&h=675&q=75&sat=-45&blur=1",
-      after:  "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&h=675&q=75"
+      before: "assets/beforeafter/before3.png",
+      after:  "assets/beforeafter/after3.png"
     }
   ]
 };
