@@ -15,20 +15,20 @@
 const PROMOTION_CONFIG = {
 
   // Master switch. false = nothing is shown and no space is reserved.
-  enabled: false,
+  enabled: true,
 
   // Name of the campaign. Used as the banner's accessible label, and – together
   // with the dates and image addresses – to remember that a visitor closed this
   // particular campaign. Give each new campaign a new name.
-  campaignName: "Festival Special Offer",
+  campaignName: "New Year Special Offer",
 
   // Banner image for tablets, laptops and desktops (screens wider than 767 px).
   // Full https:// address or a path such as "assets/images/banner-desktop.jpg".
-  desktopImage: "",
+  desktopImage: "assets/ads/ad1.png",
 
   // Banner image for phones (screens 767 px wide or narrower).
   // Leave "" to use the desktop image on phones too.
-  mobileImage: "",
+  mobileImage: "assests/ads/ad2.png",
 
   // Where a click or tap on the banner goes. Leave "" for a banner that is
   // just a picture (it then does not look or behave like a link).
@@ -57,8 +57,8 @@ const PROMOTION_CONFIG = {
   // A date that cannot be understood HIDES the banner (and logs a warning in
   // the browser console) rather than risk showing it at the wrong time.
   // Dates are compared with the visitor's device clock.
-  startDate: "",
-  endDate: "",
+  startDate: "2027-01-01",
+  endDate: "2027-01-31",
 
   // Offset used for any date above that does not spell out its own offset.
   // "+05:30" = Indian Standard Time. Use "Z" for UTC.
@@ -75,5 +75,5 @@ const PROMOTION_CONFIG = {
 
   // Description of the banner image for screen readers and for when the image
   // cannot be seen. Describe what the banner says.
-  altText: "Special promotional offer"
+  altText: "New Year promotional offer"
 };
