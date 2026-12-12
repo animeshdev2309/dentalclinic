@@ -47,7 +47,7 @@ const PROMOTION_CONFIG = {
   //   "hero-after"   directly below the hero section
   //   "floating"     a small card in the bottom-left corner
   //   "bottom-bar"   a slim bar fixed to the bottom of the screen
-  placement: "bottom-bar",
+  placement: "floating",
 
   // Optional schedule. Leave "" for no limit.
   // Format:  "YYYY-MM-DDTHH:MM:SS+05:30"   (date, time and UTC offset)
